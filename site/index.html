@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="candy-root candy-scrollbar">
+<html lang="en" class="candy-root">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -56,68 +56,71 @@
               >
             </div>
             <img hidden id="image-input" class="candy-box" alt="">
-            <label class="box gap1"
-              >fry count
-              <select id="fry-count" class="candy-select">
-                <optgroup label="only carbon now">
-                  <option value="100">100</option>
-                  <option value="50">50</option>
-                </optgroup>
-                <optgroup label="double fried">
-                  <option value="25">25</option>
-                  <option value="10">10</option>
-                </optgroup>
-                <optgroup label="deep fried">
-                  <option value="5">5</option>
-                  <option value="4">4</option>
-                  <option value="3">3</option>
-                </optgroup>
-                <optgroup label="air fryer">
-                  <option value="2">2</option>
-                  <option value="1">1</option>
-                  <option value="0">0</option>
-                </optgroup>
-              </select>
-            </label>
-            <label class="box gap1"
-              >fry quality
-              <select id="fry-quality" class="candy-select">
-                <optgroup label="only carbon now">
-                  <option value="0.01">1%</option>
-                  <option value="0.02">2%</option>
-                  <option value="0.03">3%</option>
-                  <option value="0.04">4%</option>
-                  <option value="0.05">5%</option>
-                </optgroup>
-                <optgroup label="double fried">
-                  <option value="0.1">10%</option>
-                  <option value="0.2">20%</option>
-                  <option value="0.3">30%</option>
-                </optgroup>
-                <optgroup label="deep fried">
-                  <option value="0.4">40%</option>
-                  <option value="0.5">50%</option>
-                  <option value="0.6">60%</option>
-                  <option value="0.7">70%</option>
-                </optgroup>
-                <optgroup label="air fryer">
-                  <option value="0.8">80%</option>
-                  <option value="0.9">90%</option>
-                  <option value="1">100%</option>
-                </optgroup>
-              </select>
-            </label>
-            <label class="box gap1"
-              >resize (approx.)
-              <select id="fry-size" class="candy-select">
-                <option value="0.0625">250&nbsp;&times;&nbsp;250</option>
-                <option value="0.125">350&nbsp;&times;&nbsp;350</option>
-                <option value="0.25">500&nbsp;&times;&nbsp;500</option>
-                <option value="0.5">700&nbsp;&times;&nbsp;700</option>
-                <option value="1">1000&nbsp;&times;&nbsp;1000</option>
-                <option value="Infinity">original</option>
-              </select>
-            </label>
+            <div class="candy-box image-placeholder"></div>
+            <div class="box box-row box-wrap gap2 fry-settings">
+              <label class="box gap1"
+                >fry count
+                <select id="fry-count" class="candy-select">
+                  <optgroup label="only carbon now">
+                    <option value="100">100</option>
+                    <option value="50">50</option>
+                  </optgroup>
+                  <optgroup label="double fried">
+                    <option value="25">25</option>
+                    <option value="10">10</option>
+                  </optgroup>
+                  <optgroup label="deep fried">
+                    <option value="5">5</option>
+                    <option value="4">4</option>
+                    <option value="3">3</option>
+                  </optgroup>
+                  <optgroup label="air fryer">
+                    <option value="2">2</option>
+                    <option value="1">1</option>
+                    <option value="0">0</option>
+                  </optgroup>
+                </select>
+              </label>
+              <label class="box gap1"
+                >fry quality
+                <select id="fry-quality" class="candy-select">
+                  <optgroup label="only carbon now">
+                    <option value="0.01">1%</option>
+                    <option value="0.02">2%</option>
+                    <option value="0.03">3%</option>
+                    <option value="0.04">4%</option>
+                    <option value="0.05">5%</option>
+                  </optgroup>
+                  <optgroup label="double fried">
+                    <option value="0.1">10%</option>
+                    <option value="0.2">20%</option>
+                    <option value="0.3">30%</option>
+                  </optgroup>
+                  <optgroup label="deep fried">
+                    <option value="0.4">40%</option>
+                    <option value="0.5">50%</option>
+                    <option value="0.6">60%</option>
+                    <option value="0.7">70%</option>
+                  </optgroup>
+                  <optgroup label="air fryer">
+                    <option value="0.8">80%</option>
+                    <option value="0.9">90%</option>
+                    <option value="1">100%</option>
+                  </optgroup>
+                </select>
+              </label>
+              <label class="box gap1"
+                >resize (approx.)
+                <select id="fry-size" class="candy-select">
+                  <option value="0.0625">250&nbsp;&times;&nbsp;250</option>
+                  <option value="0.125">350&nbsp;&times;&nbsp;350</option>
+                  <option value="0.25">500&nbsp;&times;&nbsp;500</option>
+                  <option value="0.5">700&nbsp;&times;&nbsp;700</option>
+                  <option value="1">1000&nbsp;&times;&nbsp;1000</option>
+                  <option value="Infinity">original</option>
+                </select>
+              </label>
+            </div>
           </fieldset>
         </form>
       </div>
@@ -132,7 +135,7 @@
               <button
                 type="button"
                 id="download-button"
-                class="candy-button candy-primary flex-auto"
+                class="candy-button candy-button--primary flex-auto"
               >
                 download
               </button>

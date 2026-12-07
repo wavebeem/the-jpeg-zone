@@ -8,7 +8,8 @@
     "build": "npm run -s check",
     "check": "npx @biomejs/biome check site",
     "check:fix": "npx @biomejs/biome check --write site",
-    "start": "npx serve site",
+    "start": "eleventy-dev-server --dir=site",
+    "dev": "node --run start",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -24,5 +25,8 @@
   "homepage": "https://github.com/wavebeem/the-jpeg-zone#readme",
   "devDependencies": {
     "@biomejs/biome": "2.5.14"
+  },
+  "dependencies": {
+    "@11ty/eleventy-dev-server": "^2.1.2"
   }
 }
